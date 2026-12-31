@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Ivymagoo
 - 👀 I’m interested in: photography, music & other stuff
 - 🌱 I’m currently learning: everything 
-- 💞️ I’m looking to collaborate on simple things
+- 
 - 📫 How to reach me: Ivymagoo@proton.me
 - 😄 Pronouns: no preference 
 - ⚡ Fun fact: None, sorry I'm kinda boring!
